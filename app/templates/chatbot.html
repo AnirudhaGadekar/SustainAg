@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SustainAG Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/chat.css') }}">
+</head>
+<body>
+  <main class="chat-page">
+    <div class="chat-container">
+      <header class="chat-header">
+        <div class="brand">
+          <img src="{{ url_for('static', filename='images/logo-small.png') }}" alt="SustainAG" class="logo">
+          <div>
+            <h1>SustainAG Assistant</h1>
+            <p class="muted">Ask about crops, fertilizers & plant disease — type naturally.</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <label class="switch">
+            <input id="modeToggle" type="checkbox">
+            <span class="slider"></span>
+          </label>
+          <span class="mode-label">Local</span>
+        </div>
+      </header>
+
+      <section id="messages" class="messages" aria-live="polite" role="log">
+        <!-- messages injected here -->
+      </section>
+
+      <form id="chatForm" class="chat-form" onsubmit="return false;">
+        <textarea id="userInput" class="input" rows="1" placeholder="Type your question..."></textarea>
+        <button id="sendBtn" class="send" type="submit" aria-label="Send message">Send</button>
+      </form>
+    </div>
+  </main>
+
+  <script>
+    // Provide the Flask endpoint paths
+    window.CHAT_CONFIG = {
+      getResponseUrl: "{{ url_for('get_response') }}",
+      useAIByDefault: false
+    };
+</script>
+
+  <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>

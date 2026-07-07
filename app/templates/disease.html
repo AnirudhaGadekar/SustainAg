@@ -1,0 +1,83 @@
+{% extends 'layout.html' %}
+{% block body %}
+
+<style>
+    body {
+        background: linear-gradient(135deg, #005AA7, #FFFDE4);
+        color: #fff;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .form-container {
+        width: 400px;
+        margin: 2rem auto;
+        background: #fff;
+        color: #333;
+        border-radius: 15px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        padding: 2rem;
+    }
+
+    .form-container h2 {
+        text-align: center;
+        color: #4caf50;
+        margin-bottom: 1.5rem;
+    }
+
+    .form-container input {
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        padding: 0.75rem;
+        margin-bottom: 1rem;
+        width: 100%;
+    }
+
+    .form-container button {
+        background-color: #4caf50;
+        border: none;
+        color: white;
+        font-size: 1.2rem;
+        font-weight: bold;
+        padding: 0.75rem 1.5rem;
+        border-radius: 10px;
+        width: 100%;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    .form-container button:hover {
+        background-color: #388e3c;
+    }
+
+    .form-container img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 1rem auto;
+        border-radius: 10px;
+    }
+</style>
+
+<!-- Form Section -->
+<div class="form-container">
+    <h2>Disease Prediction</h2>
+    <form class="form-signin" method="POST" enctype="multipart/form-data">
+        <label for="inputfile">Please Upload an Image</label>
+        <input type="file" name="file" class="form-control-file" id="inputfile" onchange="preview_image(event)" required />
+        <img id="output-image" class="rounded mx-auto d-block" />
+        <button type="submit">Predict</button>
+    </form>
+</div>
+
+<script>
+    function preview_image(event) {
+        var reader = new FileReader();
+        reader.onload = function () {
+            var output = document.getElementById('output-image');
+            output.src = reader.result;
+        };
+        reader.readAsDataURL(event.target.files[0]);
+    }
+</script>
+
+{% endblock %}

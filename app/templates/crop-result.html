@@ -1,0 +1,32 @@
+{% extends 'layout.html' %} 
+{% block body %}
+
+<style>
+    body {
+        background: linear-gradient(135deg, #4caf50, #8bc34a);
+        color: #fff;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .result-container {
+        width: 400px;
+        margin: 8rem auto;
+        background: #fff;
+        color: #333;
+        border-radius: 15px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        padding: 2rem;
+        text-align: center;
+    }
+
+    .result-container h1 {
+        color: #4caf50;
+        font-size: 1.8rem;
+    }
+</style>
+
+<div class="result-container">
+    <h1><b>You should grow <i>{{ prediction }}</i> in your farm</b></h1>
+</div>
+
+{% endblock %}

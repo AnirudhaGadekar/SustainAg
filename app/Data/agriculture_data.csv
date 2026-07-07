@@ -1,0 +1,18 @@
+soil_type,crop,disease,fertilizer,optimal_conditions,water_requirement,growth_duration,planting_season,yield_per_hectare,soil_ph_range
+Clay,Wheat,Blight,Nitrogen Fertilizer,Full Sun,Moderate,120,Autumn,3000,6.0-7.5
+Clay,Rice,Blast,Phosphorus Fertilizer,Partial Sun,High,150,Summer,4000,5.0-6.5
+Sandy,Corn,Root Rot,Potassium Fertilizer,Full Sun,Moderate,90,Spring,8000,6.0-6.8
+Sandy,Carrot,Aphids,Organic Compost,Partial Shade,Low,75,Spring,2500,5.5-7.0
+Loamy,Tomato,Blight,Organic Compost,Full Sun,High,80,Summer,20000,6.0-7.0
+Loamy,Potato,Scab,Nitrogen-Phosphorus Mix,Partial Sun,Moderate,100,Spring,25000,5.0-6.5
+Silty,Barley,Smuts,Nitrogen Fertilizer,Full Sun,Moderate,70,Autumn,5000,6.0-7.0
+Silty,Spinach,Downy Mildew,Compost,Partial Shade,Moderate,60,Spring,15000,6.5-7.5
+Peaty,Peas,Root Rot,Compost,Full Sun,Moderate,65,Spring,4000,5.5-6.5
+Chalky,Beets,Clubroot,Phosphorus Fertilizer,Partial Sun,Moderate,85,Summer,3500,6.5-8.0
+Chalky,Lettuce,Leaf Spot,Nitrogen Fertilizer,Partial Shade,High,50,Spring,2000,6.0-7.5
+Clay,Soybeans,Anthracnose,Organic Fertilizer,Full Sun,Moderate,110,Summer,3500,6.0-7.0
+Loamy,Strawberries,Gray Mold,Compost,Full Sun,High,90,Spring,15000,5.5-6.5
+Sandy,Cucumbers,Downy Mildew,Potassium Fertilizer,Partial Sun,Moderate,60,Spring,25000,6.0-7.0
+Silty,Oats,Rust,Fertilizer with Sulfur,Full Sun,Moderate,120,Autumn,4500,5.5-7.5
+Peaty,Blueberries,Mummy Berry,Acidic Fertilizer,Partial Shade,High,150,Spring,1000,4.0-5.5
+Chalky,Alfalfa,Fusarium Wilt,Nitrogen-Potassium Mix,Full Sun,Low,90,Summer,8000,6.5-7.5

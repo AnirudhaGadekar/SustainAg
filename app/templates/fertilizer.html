@@ -1,0 +1,109 @@
+{% extends 'layout.html' %}
+{% block body %}
+
+<style>
+    body {
+        background: linear-gradient(135deg, #19547b, #ffd89b);
+        color: #fff;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .form-container {
+        width: 400px;
+        margin: 2rem auto;
+        background: #fff;
+        color: #333;
+        border-radius: 15px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        padding: 2rem;
+    }
+
+    .form-container h2 {
+        text-align: center;
+        color: #4caf50;
+        margin-bottom: 1.5rem;
+    }
+
+    .form-container label {
+        font-size: 1rem;
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+    }
+
+    .form-container input, .form-container select {
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        padding: 0.75rem;
+        margin-bottom: 1rem;
+        width: 100%;
+    }
+
+    .form-container button {
+        background-color: #4caf50;
+        border: none;
+        color: white;
+        font-size: 1.2rem;
+        font-weight: bold;
+        padding: 0.75rem 1.5rem;
+        border-radius: 10px;
+        width: 100%;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    .form-container button:hover {
+        background-color: #388e3c;
+    }
+</style>
+
+<!-- Form Section -->
+<div class="form-container">
+    <h2>Fertilizer Recommendation</h2>
+    <form method="POST" action="{{ url_for('fert_recommend') }}">
+        <div class="form-group">
+            <label for="Nitrogen">Nitrogen</label>
+            <input type="number" id="Nitrogen" name="nitrogen" placeholder="Enter Nitrogen value" required />
+        </div>
+        <div class="form-group">
+            <label for="Phosphorous">Phosphorous</label>
+            <input type="number" id="Phosphorous" name="phosphorous" placeholder="Enter Phosphorous value" required />
+        </div>
+        <div class="form-group">
+            <label for="Pottasium">Pottasium</label>
+            <input type="number" id="Pottasium" name="pottasium" placeholder="Enter Pottasium value" required />
+        </div>
+        <div class="form-group">
+            <label for="crop">Crop You Want to Grow</label>
+            <select id="crop" name="cropname" required>
+                <option selected>Select crop</option>
+                <option>rice</option>
+                <option>maize</option>
+                <option>chickpea</option>
+                <option>kidneybeans</option>
+                <option>pigeonpeas</option>
+                <option>mothbeans</option>
+                <option>mungbean</option>
+                <option>blackgram</option>
+                <option>lentil</option>
+                <option>pomegranate</option>
+                <option>banana</option>
+                <option>mango</option>
+                <option>grapes</option>
+                <option>watermelon</option>
+                <option>muskmelon</option>
+                <option>apple</option>
+                <option>orange</option>
+                <option>papaya</option>
+                <option>coconut</option>
+                <option>cotton</option>
+                <option>jute</option>
+                <option>coffee</option>
+            </select>
+        </div>
+        <div>
+            <button type="submit">Predict</button>
+        </div>
+    </form>
+</div>
+
+{% endblock %}
